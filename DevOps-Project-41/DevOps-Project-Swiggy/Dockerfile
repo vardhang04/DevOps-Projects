@@ -1,5 +1,5 @@
-# Using Node.js 16 as the base image
-FROM node:16
+# Using Node.js 22 as the base image
+FROM node:22-slim
 
 # Setting up the working directory
 WORKDIR /app
